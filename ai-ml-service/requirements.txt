@@ -1,40 +1,8 @@
-# CORE FRAMEWORK
 fastapi
 uvicorn[standard]
-
-# DATABASE & CACHE
-motor
-pymongo
-dnspython
-redis
-
-# VALIDATION & ENV
-pydantic
-pydantic-settings
-python-dotenv
-
-# HTTP CLIENT
-httpx
-
-# NLP & ANALYSIS
-nltk
-vaderSentiment
 spacy
-textblob
+vaderSentiment
 textstat
-
-# ML & SIMILARITY (Torch will auto-resolve for Python 3.12)
-sentence-transformers
-torch
-scikit-learn
-
-# LANGUAGE TOOLS
-langdetect
-deep-translator
 language-tool-python
 pyspellchecker
-
-# PERFORMANCE & UTILS
-msgpack
-orjson
-python-dateutil
+langdetect
