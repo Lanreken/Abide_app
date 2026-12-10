@@ -106,6 +106,7 @@ app.get("/health", async (_req, res) => {
   const peer = aiMlPeerMonitor.getState();
   const aiMlService = peer.status === "connected" ? "connected" : "disconnected";
   try {
+    
     await getDatabase().command({ ping: 1 });
     database = "connected";
   } catch (error) {
