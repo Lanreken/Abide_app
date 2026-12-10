@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Frontend",
+    "slug": "abide-jfnphq",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.adelugba.abide",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.adelugba.abide"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "sanctuary",
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "googleAndroidClientId": "1087839681921-j0gft38rmmpet9n8tg0hf0jvie6203ls.apps.googleusercontent.com",
+      "eas": {
+        "projectId": "28cb134c-b4b1-4a54-8905-d2702d77304b"
+      }
+    },
+    "updates": {
+      "enabled": false,
+      "checkAutomatically": "ON_ERROR_RECOVERY",
+      "fallbackToCacheTimeout": 0
+    },
+    "owner": "abide"
+  }
+}
